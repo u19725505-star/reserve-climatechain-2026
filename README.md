@@ -4,10 +4,10 @@
 RESERVE screens processors for operational eligibility, explains its recommendations, estimates transport emissions, and records decision evidence.
 
 <p align="center">
-  <a href="https://reserve-climatechain.onrender.com/"><strong>Open the live demo</strong></a> ·
-  <a href="https://reserve-climatechain.onrender.com/judges"><strong>Follow the judge walkthrough</strong></a> ·
-  <a href="https://youtu.be/DFO8bHf4XKA"><strong>Watch the demo video</strong></a> ·
-  <a href="https://devpost.com/software/reserve-climate-aware-resource-routing"><strong>Devpost project</strong></a>
+  <a href="https://reserve-climatechain.onrender.com/"><img src="https://img.shields.io/badge/OPEN-LIVE_DEMO-00cfc8?style=for-the-badge&logo=render&logoColor=white" alt="Open Live Demo"></a>
+  <a href="https://reserve-climatechain.onrender.com/judges"><img src="https://img.shields.io/badge/READ-JUDGE_WALKTHROUGH-102a38?style=for-the-badge&logo=readthedocs&logoColor=7cffbd" alt="Judge Walkthrough"></a>
+  <a href="https://youtu.be/DFO8bHf4XKA"><img src="https://img.shields.io/badge/WATCH-DEMO_VIDEO-c4302b?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch Demo Video"></a>
+  <a href="https://devpost.com/software/reserve-climate-aware-resource-routing"><img src="https://img.shields.io/badge/VIEW-DEVPOST_PROJECT-003e54?style=for-the-badge&logo=devpost&logoColor=white" alt="Devpost Project"></a>
 </p>
 
 [![Python tests](https://github.com/u19725505-star/reserve-climatechain-2026/actions/workflows/tests.yml/badge.svg)](https://github.com/u19725505-star/reserve-climatechain-2026/actions/workflows/tests.yml)
